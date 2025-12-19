@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/judge.dir/link.d CMakeFiles/judge.dir/main.cpp.o CMakeFiles/judge.dir/commands.cpp.o CMakeFiles/judge.dir/json.cpp.o -o judge  /usr/lib/libfmt.so.12.1.0

@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/dongfengpo/oj/build",
+  "command": "/usr/bin/c++ -DFMT_SHARED  -std=gnu++20 -o CMakeFiles/judge.dir/main.cpp.o -c /home/dongfengpo/oj/main.cpp",
+  "file": "/home/dongfengpo/oj/main.cpp",
+  "output": "CMakeFiles/judge.dir/main.cpp.o"
+},
+{
+  "directory": "/home/dongfengpo/oj/build",
+  "command": "/usr/bin/c++ -DFMT_SHARED  -std=gnu++20 -o CMakeFiles/judge.dir/commands.cpp.o -c /home/dongfengpo/oj/commands.cpp",
+  "file": "/home/dongfengpo/oj/commands.cpp",
+  "output": "CMakeFiles/judge.dir/commands.cpp.o"
+},
+{
+  "directory": "/home/dongfengpo/oj/build",
+  "command": "/usr/bin/c++ -DFMT_SHARED  -std=gnu++20 -o CMakeFiles/judge.dir/json.cpp.o -c /home/dongfengpo/oj/json.cpp",
+  "file": "/home/dongfengpo/oj/json.cpp",
+  "output": "CMakeFiles/judge.dir/json.cpp.o"
+}
+]

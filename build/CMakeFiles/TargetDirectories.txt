@@ -1,0 +1,3 @@
+/home/dongfengpo/oj/build/CMakeFiles/judge.dir
+/home/dongfengpo/oj/build/CMakeFiles/edit_cache.dir
+/home/dongfengpo/oj/build/CMakeFiles/rebuild_cache.dir

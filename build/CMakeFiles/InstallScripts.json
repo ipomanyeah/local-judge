@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/dongfengpo/oj/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
